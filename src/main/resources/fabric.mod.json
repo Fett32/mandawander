@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "mandawander",
+  "version": "${version}",
+  "name": "MandaWander",
+  "description": "Caps how far Cobblemon Pokemon pick wander-step targets. Tethered Pokemon stay close to home without changing the pasture's recall boundary. Configurable horizontal + vertical radii.",
+  "authors": ["Fett"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["me.fett.mandawander.MandaWander"]
+  },
+  "mixins": [
+    "mandawander.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "cobblemon": ">=1.7.0"
+  }
+}

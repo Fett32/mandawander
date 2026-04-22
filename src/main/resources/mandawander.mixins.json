@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "me.fett.mandawander.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "CobblemonRandomSurfacePosMixin",
+    "AboveGroundTargetingMixin",
+    "FuzzyTargetingMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
